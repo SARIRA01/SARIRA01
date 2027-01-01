@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:8B5CF6,100:00C9A7&height=210&section=header&text=Achraf%20Sarira&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=Full%20Stack%20Developer%20in%20training&descAlignY=56&descSize=18" alt="Header" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=680&lines=React+on+the+front%2C+Laravel+on+the+back;Currently+building+2+full-stack+apps;Open+to+a+1-month+internship+from+Feb+2027)](https://readme-typing-svg.demolab.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?letterSpacing=3px&font=Inconsolata&weight=600&size=22&pause=1000&color=24E16A&center=true&vCenter=true&width=680&lines=React+on+the+front%2C+Laravel+on+the+back;Currently+building+2+full-stack+apps;Open+to+a+1-month+internship+from+Feb+2027)](https://readme-typing-svg.demolab.com)
 
 </div>
 
@@ -34,6 +34,8 @@ const achraf: Developer = {
 };
 ```
 
+<br>
+
 ---
 
 ## 💼 Experience
@@ -52,6 +54,8 @@ Created and updated pages, improved UI/UX, content integration, performance and 
 
 </div>
 
+<br>
+
 ---
 
 ## 🚀 Currently building
@@ -60,7 +64,7 @@ Created and updated pages, improved UI/UX, content integration, performance and 
 <tr>
 <td width="50%" valign="top">
 
-### 🏫 Training Center Manager
+  ### 🏫 Training Center Manager
 Manage programs, trainees and registrations.
 
 - 🔐 Authentication & protected admin area
@@ -72,7 +76,7 @@ Manage programs, trainees and registrations.
 </td>
 <td width="50%" valign="top">
 
-### 🏨 Hotel Management System
+  ### 🏨 Hotel Management System
 Bookings for rooms, clients and stays.
 
 - 👥 Three spaces: client, reception, admin
@@ -84,6 +88,8 @@ Bookings for rooms, clients and stays.
 </td>
 </tr>
 </table>
+
+<br>
 
 ---
 
@@ -116,24 +122,7 @@ Bookings for rooms, clients and stays.
 
 </div>
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=SARIRA01&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Stats" />
-<img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=SARIRA01&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=SARIRA01&theme=tokyonight&hide_border=true" alt="Streak" width="55%" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SARIRA01&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="95%" />
-
-</div>
+<br>
 
 ---
 
